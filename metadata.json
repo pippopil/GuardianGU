@@ -1,0 +1,6 @@
+{
+  "name": "ОЗУ Страж ГУ — spm8666p1_64_car",
+  "description": "Сверхлёгкий монитор и автоочиститель ОЗУ для автомобильного головного устройства Android 9 (spm8666p1_64_car) с умным отбором некритичных процессов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
